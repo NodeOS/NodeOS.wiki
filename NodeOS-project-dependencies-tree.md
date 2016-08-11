@@ -7,7 +7,7 @@
   * [nodeos-cross-toolchain](https://github.com/NodeOS/nodeos-cross-toolchain)
     [![Build Status](https://semaphoreci.com/api/v1/nodeos/nodeos-cross-toolchain/branches/master/shields_badge.svg)](https://semaphoreci.com/nodeos/nodeos-cross-toolchain)
     * async
-    * *download*
+    * *download-manager*
     * fs-extra
     * prebuild-install
     * prebuild
@@ -16,36 +16,44 @@
     * [cpio2tar](https://github.com/piranna/cpio2tar)
       * cpio-stream
       * tar-stream
-    * *download*
+    * *download-manager*
     * minimist (^1.2.0)
-    * [nodeos-nodejs](https://github.com/NodeOS/nodejs)
-      [![Build Status](https://semaphoreci.com/api/v1/nodeos/nodejs/branches/master/badge.svg)](https://semaphoreci.com/nodeos/nodejs)
-      * prebuild-install (1.0.2)
-      * [buho](https://github.com/piranna/buho)
-        [![Build Status](https://travis-ci.org/piranna/buho.svg?branch=master)](https://travis-ci.org/piranna/buho)
-        [![Coverage Status](https://coveralls.io/repos/github/piranna/buho/badge.svg?branch=master)](https://coveralls.io/github/piranna/buho?branch=master)
-        * concat-stream (^1.5.1)
-        * *[github-basic](https://github.com/piranna/github-basic)*
-        * github-from-package (0.0.0)
-        * github-url-to-object (^2.2.3)
-        * minimist (^1.2.0)
-        * [easy-coveralls](https://github.com/piranna/easy-coveralls)
-          [![Build Status](https://travis-ci.org/piranna/easy-coveralls.svg?branch=master)](https://travis-ci.org/piranna/easy-coveralls)
-          [![Coverage Status](https://coveralls.io/repos/github/piranna/easy-coveralls/badge.svg?branch=master)](https://coveralls.io/github/piranna/easy-coveralls?branch=master)
-          * coveralls (^2.11.11)
-          * fs-extra (^0.30.0)
-          * *[jscoverage](https://github.com/piranna/jscoverage)*
-          * mocha-lcov-reporter (^1.2.0)
-        * mocha (^2.5.3)
-        * nock (^8.0.0)
-      * prebuild (^4.2.2)
-      * *[publish](https://github.com/piranna/node-publish)*
-    * [qemu](https://github.com/NodeOS/qemu)
-      [![Build Status](https://semaphoreci.com/api/v1/nodeos/qemu/branches/master/shields_badge.svg)](https://semaphoreci.com/nodeos/qemu)
-      * prebuild-install (1.0.2)
-      * prebuild (^4.2.2)
+    * *nodeos-nodejs*
+    * *qemu*
     * suppose (^0.6.1)
   * [nodeos-initramfs](https://github.com/NodeOS/nodeos-initramfs)
+    [![Build Status](https://semaphoreci.com/api/v1/nodeos/nodeos-initramfs/branches/master/badge.svg)](https://semaphoreci.com/nodeos/nodeos-initramfs)
+    * *download-manager*
+    * [nodeos-mount-filesystems](https://github.com/NodeOS/nodeos-mount-filesystems)
+      * async (^1.5.2)
+      * mkdirp (^0.5.1)
+      * rimraf (^2.5.2)
+      * prompt (*)
+    * [nodeos-mount-utils](https://github.com/NodeOS/nodeos-mount-utils)
+      * mkdirp (^0.5.1)
+      * [nodeos-mount](https://github.com/NodeOS/nodeos-mount)
+        [![bitHound Score](https://www.bithound.io/NodeOS/nodeos-mount/badges/score.svg)](https://www.bithound.io/NodeOS/nodeos-mount)
+        * async (^1.5.2)
+        * nan (^2.2.0)
+        * grunt (~0.4.5)
+        * grunt-mocha-test (~0.12.7)
+        * grunt-contrib-watch (~0.6.1)
+        * grunt-node-gyp (~3.0.0)
+        * q (~1.4.1)
+      * posix (^4.0.0)
+      * chai (^3.5.0)
+      * errno-codes (^1.0.2)
+      * istanbul (^0.4.3)
+      * mocha (^2.4.5)
+      * proxyquire (^1.7.4)
+      * rimraf (^2.5.2)
+      * sinon (^1.17.3)
+      * sinon-chai (^2.8.0)
+    * *nodeos-nodejs*
+    * [usrbinenv](https://github.com/piranna/usrbinenv)
+      * kexec (^2.0.0)
+    * *qemu*
+    * suppose (^0.6.1)
   * [nodeos-rootfs](https://github.com/NodeOS/nodeos-rootfs)
   * [nodeos-usersfs](https://github.com/NodeOS/nodeos-usersfs)
 * [download-manager](https://github.com/piranna/download-manager)
@@ -75,3 +83,29 @@
   * force-array
   * got
   * strip-dirs
+* [nodeos-nodejs](https://github.com/NodeOS/nodejs)
+  [![Build Status](https://semaphoreci.com/api/v1/nodeos/nodejs/branches/master/badge.svg)](https://semaphoreci.com/nodeos/nodejs)
+  * prebuild-install (1.0.2)
+  * [buho](https://github.com/piranna/buho)
+    [![Build Status](https://travis-ci.org/piranna/buho.svg?branch=master)](https://travis-ci.org/piranna/buho)
+    [![Coverage Status](https://coveralls.io/repos/github/piranna/buho/badge.svg?branch=master)](https://coveralls.io/github/piranna/buho?branch=master)
+    * concat-stream (^1.5.1)
+    * *[github-basic](https://github.com/piranna/github-basic)*
+    * github-from-package (0.0.0)
+    * github-url-to-object (^2.2.3)
+    * minimist (^1.2.0)
+    * [easy-coveralls](https://github.com/piranna/easy-coveralls)
+      [![Build Status](https://travis-ci.org/piranna/easy-coveralls.svg?branch=master)](https://travis-ci.org/piranna/easy-coveralls)
+      [![Coverage Status](https://coveralls.io/repos/github/piranna/easy-coveralls/badge.svg?branch=master)](https://coveralls.io/github/piranna/easy-coveralls?branch=master)
+      * coveralls (^2.11.11)
+      * fs-extra (^0.30.0)
+      * *[jscoverage](https://github.com/piranna/jscoverage)*
+      * mocha-lcov-reporter (^1.2.0)
+    * mocha (^2.5.3)
+    * nock (^8.0.0)
+  * prebuild (^4.2.2)
+  * *[publish](https://github.com/piranna/node-publish)*
+* [qemu](https://github.com/NodeOS/qemu)
+  [![Build Status](https://semaphoreci.com/api/v1/nodeos/qemu/branches/master/shields_badge.svg)](https://semaphoreci.com/nodeos/qemu)
+  * prebuild-install (1.0.2)
+  * prebuild (^4.2.2)
