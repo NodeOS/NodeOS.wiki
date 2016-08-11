@@ -84,7 +84,10 @@
     * nock (2.12.0)
     * rimraf (2.2.8)
     * xo
-  * *[download-checksum](https://github.com/piranna/download-checksum)*
+  * [download-checksum](https://github.com/piranna/download-checksum)
+    * async (^1.5.2)
+    * inherits (^2.0.1)
+    * openpgp (^2.1.0)
   * download-status
   * force-array
   * got
