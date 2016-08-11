@@ -55,6 +55,12 @@
     * *qemu*
     * suppose (^0.6.1)
   * [nodeos-rootfs](https://github.com/NodeOS/nodeos-rootfs)
+    * *download-manager*
+    * [genfatfs](https://github.com/NodeOS/genfatfs)
+      [![Build Status](https://semaphoreci.com/api/v1/nodeos/genfatfs/branches/master/badge.svg)](https://semaphoreci.com/nodeos/genfatfs)
+      * prebuild-install (^1.1.0)
+      * prebuild (^4.2.2)
+    * *qemu*
   * [nodeos-usersfs](https://github.com/NodeOS/nodeos-usersfs)
 * [download-manager](https://github.com/piranna/download-manager)
   * diff
