@@ -108,7 +108,11 @@
       * prompt (^1.0.0)
       * mocha (^2.4.5)
       * mocha-eslint (^2.0.2)
-    * node-bin-getty": "NodeOS/node-bin-getty",
+    * [node-bin-getty](https://github.com/NodeOS/node-bin-getty)
+      * [src-unistd](https://github.com/NodeOS/node-src-unistd)
+        * nan (^2.0.9)
+      * [src-termios](https://github.com/NodeOS/node-src-termios)
+        * nan (^2.0.9)
     * [node-wget](https://github.com/tylerl0706/wgetjs)
       [![NPM version](https://badge.fury.io/js/wgetjs.png?branch=master)](http://badge.fury.io/js/wgetjs)
       [![Build Status](https://travis-ci.org/angleman/wgetjs.png?branch=master)](https://travis-ci.org/angleman/wgetjs)
