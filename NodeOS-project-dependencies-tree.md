@@ -164,7 +164,7 @@
     * [pstree](https://github.com/piranna/pstree)
       * archy (^1.0.0)
       * async (^1.5.2)
-      * *[scanf](https://github.com/piranna/node-scanf)*
+      * scanf (^0.7.2)
     * slap (^0.1.60)
     * *qemu*
 * [download-manager](https://github.com/piranna/download-manager)
