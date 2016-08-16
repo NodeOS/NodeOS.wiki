@@ -168,35 +168,25 @@
     * slap (^0.1.60)
     * *qemu*
 * [download-manager](https://github.com/piranna/download-manager)
+  [![Build Status](https://travis-ci.org/piranna/download-manager.svg?branch=master)](https://travis-ci.org/piranna/download-manager)
+  [![Coverage Status](https://coveralls.io/repos/github/piranna/download-manager/badge.svg?branch=master)](https://coveralls.io/github/piranna/download-manager?branch=master)
+  * async (^2.0.1)
   * diff
-  * *[download](https://github.com/NodeOS/download)*
-    * caw (1.0.1),
-    * concat-stream (1.4.7)
-    * each-async (1.0.0)
-    * filenamify (1.0.1)
-    * got (5.0.0)
-    * gulp-decompress (1.2.0)
-    * gulp-rename (1.2.0)
-    * is-url (1.2.0)
-    * object-assign (4.0.1)
-    * read-all-stream (3.0.0)
-    * readable-stream (2.0.2)
-    * stream-combiner2 (1.1.1)
-    * vinyl (1.0.0)
-    * *[vinyl-fs](https://github.com/NodeOS/vinyl-fs)*
-    * ware (1.2.0)
-    * ava (0.2.0)
-    * nock (2.12.0)
-    * rimraf (2.2.8)
-    * xo
   * [download-checksum](https://github.com/piranna/download-checksum)
-    * async (^1.5.2)
     * inherits (^2.0.1)
     * openpgp (^2.1.0)
-  * download-status
-  * force-array
-  * got
-  * strip-dirs
+  * force-array (^3.1.0)
+  * got (^6.3.0)
+  * gunzip-maybe (^1.3.1)
+  * multi-progress (^2.0.0)
+  * pump (^1.0.1)
+  * rimraf (^2.5.4)
+  * strip-dirs (^2.0.0)
+  * tar-fs (^1.13.0)
+  * easy-coveralls (0.0.1)
+  * mocha (^3.0.2)
+  * nock (^8.0.0)
+  * tmp (0.0.28)
 * [nodeos-nodejs](https://github.com/NodeOS/nodejs)
   [![Build Status](https://semaphoreci.com/api/v1/nodeos/nodejs/branches/master/badge.svg)](https://semaphoreci.com/nodeos/nodejs)
   * prebuild-install (1.0.2)
