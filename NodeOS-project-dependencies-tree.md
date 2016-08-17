@@ -173,8 +173,10 @@
   * async (^2.0.1)
   * diff
   * [download-checksum](https://github.com/piranna/download-checksum)
+    [![Build Status](https://travis-ci.org/piranna/download-checksum.svg?branch=master)](https://travis-ci.org/piranna/download-checksum)
+    [![Coverage Status](https://coveralls.io/repos/github/piranna/download-checksum/badge.svg?branch=master)](https://coveralls.io/github/piranna/download-checksum?branch=master)
     * inherits (^2.0.1)
-    * openpgp (^2.1.0)
+    * openpgp (^2.3.2)
   * force-array (^3.1.0)
   * got (^6.3.0)
   * gunzip-maybe (^1.3.1)
