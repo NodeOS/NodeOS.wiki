@@ -172,6 +172,8 @@
   [![Coverage Status](https://coveralls.io/repos/github/piranna/download-manager/badge.svg?branch=master)](https://coveralls.io/github/piranna/download-manager?branch=master)
   * async (^2.0.1)
   * [bzip2-maybe](https://github.com/piranna/bzip2-maybe)
+    [![build status](http://img.shields.io/travis/piranna/bzip2-maybe.svg?style=flat)](http://travis-ci.org/piranna/bzip2-maybe)
+    [![Coverage Status](https://coveralls.io/repos/github/piranna/bzip2-maybe/badge.svg?branch=master)](https://coveralls.io/github/piranna/bzip2-maybe?branch=master)
     * is-bzip2 (^1.0.0)
     * peek-stream (^1.1.1)
     * pumpify (^1.3.5)
