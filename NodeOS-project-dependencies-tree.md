@@ -156,7 +156,7 @@
       * to-string-stream (^0.1.0)
       * uuid (^2.0.2)
       * concat-stream (^1.5.1)
-      * easy-coveralls (0.0.1)
+      * *easy-coveralls*
       * mocha (^2.5.3)
       * string-to-stream (^1.1.0)
     * ntp-client (^0.5.3)
@@ -167,6 +167,8 @@
       * scanf (^0.7.2)
     * slap (^0.1.60)
     * *qemu*
+
+# Common packages
 * [download-manager](https://github.com/piranna/download-manager)
   [![Build Status](https://travis-ci.org/piranna/download-manager.svg?branch=master)](https://travis-ci.org/piranna/download-manager)
   [![Coverage Status](https://coveralls.io/repos/github/piranna/download-manager/badge.svg?branch=master)](https://coveralls.io/github/piranna/download-manager?branch=master)
@@ -180,7 +182,7 @@
     * through2 (^2.0.1)
     * unbzip2-stream (^1.0.9)
     * concat-stream (^1.5.1)
-    * easy-coveralls (0.0.1)
+    * *easy-coveralls*
     * standard (^8.0.0-beta.5)
     * tape (^4.6.0)
   * diff
@@ -197,7 +199,7 @@
   * rimraf (^2.5.4)
   * strip-dirs (^2.0.0)
   * tar-fs (^1.13.0)
-  * easy-coveralls (0.0.1)
+  * *easy-coveralls*
   * mocha (^3.0.2)
   * nock (^8.0.0)
   * tmp (0.0.28)
@@ -212,13 +214,7 @@
     * github-from-package (0.0.0)
     * github-url-to-object (^2.2.3)
     * minimist (^1.2.0)
-    * [easy-coveralls](https://github.com/piranna/easy-coveralls)
-      [![Build Status](https://travis-ci.org/piranna/easy-coveralls.svg?branch=master)](https://travis-ci.org/piranna/easy-coveralls)
-      [![Coverage Status](https://coveralls.io/repos/github/piranna/easy-coveralls/badge.svg?branch=master)](https://coveralls.io/github/piranna/easy-coveralls?branch=master)
-      * coveralls (^2.11.11)
-      * fs-extra (^0.30.0)
-      * *[jscoverage](https://github.com/piranna/jscoverage)*
-      * mocha-lcov-reporter (^1.2.0)
+    * *easy-coveralls*
     * mocha (^2.5.3)
     * nock (^8.0.0)
   * prebuild (^4.2.2)
@@ -229,3 +225,10 @@
   * prebuild (^4.2.2)
 * [src-sockios](https://github.com/NodeOS/sockios)
   * nan (^2.0.9)
+* [easy-coveralls](https://github.com/piranna/easy-coveralls)
+  [![Build Status](https://travis-ci.org/piranna/easy-coveralls.svg?branch=master)](https://travis-ci.org/piranna/easy-coveralls)
+  [![Coverage Status](https://coveralls.io/repos/github/piranna/easy-coveralls/badge.svg?branch=master)](https://coveralls.io/github/piranna/easy-coveralls?branch=master)
+  * coveralls (^2.11.11)
+  * fs-extra (^0.30.0)
+  * *[jscoverage](https://github.com/piranna/jscoverage)*
+  * mocha-lcov-reporter (^1.2.0)
