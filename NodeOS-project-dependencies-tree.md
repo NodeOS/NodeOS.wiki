@@ -86,7 +86,7 @@
     * dhcpjs (^0.5.0)
     * [debugfs](https://github.com/piranna/DebugFS)
       * async (^1.5.0)
-    * *[Palmtree](https://github.com/lite20/palmtree)
+    * [Palmtree](https://github.com/lite20/palmtree)
     * [genext2fs](https://github.com/NodeOS/genext2fs)
       [![Build Status](https://semaphoreci.com/api/v1/nodeos/genext2fs/branches/master/badge.svg)](https://semaphoreci.com/nodeos/genext2fs)
       * prebuild-install (1.0.2)
