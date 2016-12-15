@@ -32,6 +32,7 @@ Then you install the dependencies listed below
 - cross compiler dependencies: `apt-get -qq -y gcc g++ realpath texinfo`
 - barebones dependencies: `apt-get -qq -y bc libpixman-1-dev`
 - rootfs dependencies: `apt-get -qq -y genisoimage libuuid:i386`
+- initramfs dependencies: `apt-get -qq -y cpio`
 - userfs dependencies: `apt-get -qq -y autoconf automake`
 - qemu dependencies: `apt-get -qq -y libsdl1.2-dev`
 
