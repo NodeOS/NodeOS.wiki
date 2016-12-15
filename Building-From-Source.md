@@ -39,7 +39,7 @@ Then you install the dependencies listed below
 Or as a one liner:
 
 ```bash
-$ apt-get -qq -y gcc g++ realpath texinfo bc libpixman-1-dev genisoimage libuuid:i386 autoconf automake libsdl1.2-dev
+$ apt-get -qq -y gcc g++ realpath texinfo bc libpixman-1-dev genisoimage libuuid:i386 cpio autoconf automake libsdl1.2-dev
 ```
 
 Or just run if you're outside the folder
