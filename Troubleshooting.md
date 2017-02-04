@@ -1,16 +1,20 @@
 # Troubleshooting
 
-If you have problems to compile your NodeOS version or get errors during the compile process then please look below.
+If you have problems to compile your NodeOS version or get errors during the
+compile process then please look below.
 
 ## NodeOS boots into the REPL
 
-This error occurs when NodeOS cant mount the filesystem. This will propably happen when you compile your NodeOS with Arch Linux.
+This error occurs when NodeOS cant mount the filesystem. This will propably
+happen when you compile your NodeOS with Arch Linux.
 
-**Solution: No possible Solution**
+**Solution: Use a newer version of NodeOS, if its still failing to mount
+please open a issue**
 
 ## Incorrect NPM Version
 
-This error mostly occurs when you use NPM 3 with Node.js 5.x because NPM 3 uses a flat dependency structure
+This error mostly occurs when you use NPM 3 with Node.js 5.x because NPM 3 uses
+a flat dependency structure
 
 ```bash
 cp: the call of stat for 'node_modules/nodeos-barebones/out/latest' is not possible: file or directory not found
@@ -18,7 +22,8 @@ cp: the call of stat for 'node_modules/nodeos-initramfs/out/latest' is not possi
 cp: the call of stat for 'node_modules/nodeos-usersfs/out/latest' is not possible: file or directory not found
 ```
 
-**Solution: Please change your Node.js version from 5.x to 4.x and your NPM version from 3.x to 2.x**
+**Solution: Please change your Node.js version from 5.x to 4.x and your NPM
+version from 3.x to 2.x**
 
 Reference: Issue [#223](../issues/223)
 
@@ -116,4 +121,34 @@ scripts/install: line 93: genext2fs: command not found
 
 **Solution: You need to install genext2fs**
 
-##  
+## Docker: module /bin/exclfs cant be found
+
+```bash
+$ npm run docker
+
+> NodeOS@1.0.0-RC3 docker /home/luii/Dokumente/git/NodeOS
+> scripts/docker
+
+mount procfs: Resource busy
+module.js:471
+    throw err;
+    ^
+
+Error: Cannot find module '/bin/exclfs'
+    at Function.Module._resolveFilename (module.js:469:15)
+    at Function.Module._load (module.js:417:25)
+    at Module.require (module.js:497:17)
+    at require (internal/module.js:20:19)
+    at Object.<anonymous> (/lib/node_modules/usrbinenv/server.js:97:12)
+    at Module._compile (module.js:570:32)
+    at Object.Module._extensions..js (module.js:579:10)
+    at Module.load (module.js:487:32)
+    at tryModuleLoad (module.js:446:12)
+    at Function.Module._load (module.js:438:3)
+```
+
+**Solution: For now there is no solution for this problem**
+
+Reference: Issue [#326](../issues/326)
+
+##
