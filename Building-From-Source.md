@@ -110,7 +110,7 @@ $ npm run dockerBuild
 the current version (1.0.0-RC3) of NodeOS that /bin/exclfs cant be found
 for more Information check out Issue [#326](../issues/326)_**
 
-then preced with **Step 5**
+then precede with **Step 5**
 
 ## Step 5: Run your fresh NodeOS build
 
