@@ -31,7 +31,7 @@ Then you install the dependencies listed below
 
 - cross compiler dependencies: `apt-get -qq -y gcc g++ realpath texinfo`
 - barebones dependencies: `apt-get -qq -y bc libpixman-1-dev`
-- rootfs dependencies: `apt-get -qq -y genisoimage libuuid:i386`
+- bootfs dependencies: `apt-get -qq -y genisoimage libuuid:i386`
 - initramfs dependencies: `apt-get -qq -y cpio`
 - userfs dependencies: `apt-get -qq -y autoconf automake`
 - qemu dependencies: `apt-get -qq -y libsdl1.2-dev`
@@ -56,7 +56,7 @@ need the dependencies for Arch Linux
 
 - cross compiler dependencies: `pacman -S gcc texinfo python2`
 - barebones dependencies: `pacman -S bc pixman lib32-pixman`
-- rootfs dependencies: `pacman -S cdrkit`
+- bootfs dependencies: `pacman -S cdrkit`
 - initramfs dependencies: `pacman -S cpio`
 - userfs dependencies: `pacman -S autoconf automake`
 - qemu dependencies: `pacman -S sdl`
