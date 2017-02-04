@@ -21,3 +21,4 @@
 - **Contributing**
   - [[Dependency Tree]]
 - **[[Troubleshooting]]**
+- **[[FAQ]]**
