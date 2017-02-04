@@ -2,9 +2,11 @@
 
 ## Why?
 
-- Speed up your deployment
-- Cut down the installation time for NodeOS
-- If you having problems compiling it yourself
+We provide prebuild images to...
+
+- ... get you started quickly
+- ... speed up your deployment
+- ... help you, if you having problems compiling it yourself
 
 ## Downloading precompiled Binaries
 
