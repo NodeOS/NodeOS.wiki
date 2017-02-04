@@ -22,8 +22,7 @@ cp: the call of stat for 'node_modules/nodeos-initramfs/out/latest' is not possi
 cp: the call of stat for 'node_modules/nodeos-usersfs/out/latest' is not possible: file or directory not found
 ```
 
-**Solution: Please change your Node.js version from 5.x to 4.x and your NPM
-version from 3.x to 2.x**
+**Solution: Please use the newest version of NodeOS to resolve this problem**
 
 Reference: Issue [#223](../issues/223)
 
@@ -52,7 +51,7 @@ npm ERR! Exit status 1
 npm ERR! etc...
 ```
 
-**Solution: Please change your Node version from 5.x to 4.x and your NPM version from 3.x to 2.x**
+**Solution: Please use the newest version of NodeOS to resolve this problem**
 
 Reference: Issue [#218](../issues/218)
 
@@ -109,7 +108,7 @@ In older version qemu were a normal dependency, for the new versions of NodeOS, 
 }
 ```
 
-**Solution: Use newer version of NodeOS**
+**Solution: Please use the newest version of NodeOS to resolve this problem**
 
 Reference: Issue [#212](../issues/212)
 
