@@ -4,7 +4,7 @@
 
 NodeOs is a lightweight operating system using Node.js as userspace. NodeOS is an operating system build entirely in Javascript and managed by npm. Any package in npm is a NodeOS package, which at last count was 244,180 packages. The goal of NodeOS is to provide just enough to let npm provide the rest. Since anyone can contribute to npm, anyone can create NodeOS packages.
 
-**Quick links:** [[Getting Started]] | [[Building From Source]]
+**Quick links:** [[Getting Started|Commands]] | [[Installation|Building From Source]]
 
 ## Contributors
 
