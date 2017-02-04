@@ -1,4 +1,4 @@
-<img src="https://cdn.rawgit.com/NodeOS/media/master/NodeOS.svg" alt="NodeOS" width="256" />
+<img src="https://cdn.rawgit.com/NodeOS/media/master/NodeOS.png" alt="NodeOS" width="256" />
 
 # What is NodeOS?
 
@@ -17,7 +17,7 @@ Here are some great people who have helped NodeOS in some significant way. In no
 - [Jake Verbaten](https://github.com/raynos) (Giving the wiki a push)
 - [Jesús Leganés Combarro](https://github.com/piranna) (In depth discussions)
 - [Adam Ulvi](https://github.com/aulvi) (for taking charge of #node-os on irc)
-- [Philipp Czarnetzki](https://github.com/luii) (Updating the Wiki)
+- [Philipp Czarnetzki](https://github.com/luii) (Wiki Maintainer)
 - [Lite20](https://twitter.com/lightningboy24) (Wiki Maintainer)
 
 Everyone above is awesome!
