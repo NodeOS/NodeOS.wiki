@@ -1,6 +1,6 @@
 - [[What is NodeOS|Home]]
 - [[Introduction]]
-- Installation
+- **Installation**
   - [[Using precompiled Binaries]]
   - [[Building From Source]]
     - [Prerequisites](https://github.com/NodeOS/NodeOS/wiki/Building-From-Source#step-1-prerequisites)
@@ -9,13 +9,13 @@
     - [Installation](https://github.com/NodeOS/NodeOS/wiki/Building-From-Source#step-3-installation)
     - [Build NodeOS](https://github.com/NodeOS/NodeOS/wiki/Building-From-Source#step-4-build-nodeos)
     - [Run the build](https://github.com/NodeOS/NodeOS/wiki/Building-From-Source#step-5-run-your-fresh-nodeos-build)
-- Getting Started
+- **Getting Started**
   - [Service Starter](https://github.com/NodeOS/NodeOS/wiki/Service-Starter-(PalmTree))
   - [[Commands]]
   - [[Filesystem]]
-- Roadmaps
+- **Roadmaps**
   - [Alpha Roadmap](https://github.com/NodeOS/NodeOS/issues/37)
   - [Beta Roadmap](https://github.com/NodeOS/NodeOS/issues/146)
-- Contributing
+- **Contributing**
   - [[Dependency Tree]]
 - [[Troubleshooting]]
