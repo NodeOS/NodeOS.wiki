@@ -20,4 +20,4 @@
   - [Beta Roadmap](https://github.com/NodeOS/NodeOS/issues/146)
 - **Contributing**
   - [[Dependency Tree]]
-- [[Troubleshooting]]
+- **[[Troubleshooting]]**
