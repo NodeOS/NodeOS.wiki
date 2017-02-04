@@ -16,6 +16,6 @@
 - Roadmaps
   - [Alpha Roadmap](https://github.com/NodeOS/NodeOS/issues/37)
   - [Beta Roadmap](https://github.com/NodeOS/NodeOS/issues/146)
-- [[Contributing]]
+- Contributing
   - [[Dependency Tree]]
 - [[Troubleshooting]]
