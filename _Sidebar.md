@@ -2,6 +2,8 @@
 - [[Introduction]]
 - **Installation**
   - [[Using precompiled Binaries]]
+    - [Why?](https://github.com/NodeOS/NodeOS/wiki/Using-precompiled-Binaries#why)
+    - [Downloading precompiled Binaries](https://github.com/NodeOS/NodeOS/wiki/Using-precompiled-Binaries#downloading-precompiled-binaries)
   - [[Building From Source]]
     - [Prerequisites](https://github.com/NodeOS/NodeOS/wiki/Building-From-Source#step-1-prerequisites)
     - [Debian/Ubuntu dependencies](https://github.com/NodeOS/NodeOS/wiki/Building-From-Source#step-2a-debianubuntu-dependencies)
