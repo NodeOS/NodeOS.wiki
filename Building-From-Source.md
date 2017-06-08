@@ -55,7 +55,7 @@ Once you have installed the prerequisites you
 need the dependencies for Arch Linux
 
 - cross compiler dependencies: `pacman -S gcc texinfo python2`
-- barebones dependencies: `pacman -S bc pixman lib32-pixman`
+- barebones dependencies: `pacman -S bc libcurl-gnutls pixman lib32-pixman`
 - bootfs dependencies: `pacman -S cdrkit`
 - initramfs dependencies: `pacman -S cpio`
 - userfs dependencies: `pacman -S autoconf automake`
