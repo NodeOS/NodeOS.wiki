@@ -61,9 +61,6 @@ need the dependencies for Arch Linux
 - userfs dependencies: `pacman -S autoconf automake`
 - qemu dependencies: `pacman -S sdl`
 
-**_Note: The initramfs dependencies are not shipped with the installation of
-Arch Linux thats why we need to install them on Arch Linux_**
-
 Or as one liner:
 
 ```bash
@@ -75,9 +72,7 @@ $ pacman -S gcc texinfo python2 bc pixman lib32-pixman cdrkit cpio autoconf auto
 Once you've installed the correct dependencies for your operating system you
 can start with the installation of NodeOS.
 
-**_Note: If you have Arch Linux you need to set python2 as default binary when
-you run `python`. Because the standard python binary is python3 and nodegyp
-doesn't uses it._** To do this, run following commands:
+To do this, run following commands:
 
 ```bash
 $ cd /usr/bin
@@ -106,9 +101,6 @@ if you want to build NodeOS for Docker run the following commands:
 $ PLATFORM=docker npm run build
 $ npm run dockerBuild
 ```
-**_WARNING: If you try to start the generated docker image you'll get a error on
-the current version (1.0.0-RC3) of NodeOS that /bin/exclfs cant be found
-for more Information check out Issue [#326](../issues/326)_**
 
 then precede with **Step 5**
 
@@ -142,5 +134,3 @@ username and password is `nodeos` and cannot be changed without altering code.
 $ username: nodeos
 $ password: nodeos
 ```
-
-**Note: This is not permanent on later versions this will be changed**
