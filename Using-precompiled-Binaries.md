@@ -2,22 +2,17 @@
 
 ## Why?
 
-We provide prebuild images to...
+We provide prebuilt images to...
 
 - ... get you started quickly
 - ... speed up your deployment
 - ... help you, if you having problems compiling it yourself
 
-## Downloading precompiled Binaries
+## Downloading precompiled binaries
 
-First you need to go to [Releases](https://github.com/NodeOS/NodeOS/releases).
-Then Choose your architecture and your Platform.
-You can choose between the `x86_64` and `i386` architecture.
-And you can choose between `docker`, `img`, `iso` and `qemu` as Platform.
+First, you need to go to the [releases page](https://github.com/NodeOS/NodeOS/releases). The files are labeled like `architecture-platform.zip`, where `architecture` is `x86_64` or `i386`, and `platform` is `docker`, `img`, `iso`, or `qemu`.
 
-After you downloaded your specified package you just unzip it and and run it.
-
-For the `img` and `iso` binary you get:
+After you downloaded your desired package, you can just unzip it and and run it. For the `img` and `iso` platforms, you get:
 
 ```
 bootfs.(img|iso)
@@ -25,7 +20,7 @@ run.sh      <-- you need to run this
 usersfs.img
 ```
 
-For `qemu` you get something like this:
+For `qemu`, you get:
 
 ```
 initramfs.cpio.gz
@@ -35,7 +30,7 @@ run.sh      <-- you need to run this
 usersfs.img
 ```
 
-And for `docker` its pretty much the same
+And for `docker`, it's pretty much the same:
 
 ```
 barebones.tar.gz
@@ -46,9 +41,8 @@ run.sh     <-- you need to run this
 usersfs.tar.gz
 ```
 
-**_Note: Currently the generated Docker image cant be started for more
-Information take a look at Issue [#326](../issues/326), [#272](../issues/272)
-and [#227](../issues/227)_**
+***Note: Currently, the generated Docker image can't be started. For more
+information, take a look at issues [#326](../issues/326), [#272](../issues/272)
+and [#227](../issues/227)***
 
-Overall its very simple to deploy NodeOS,
-if you want to build NodeOS from Source look at [[this|Building From Source]]
+Overall, it's very simple to deploy NodeOS. If you want to build NodeOS from source, take a look at [[Building From Source]].
