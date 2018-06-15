@@ -41,8 +41,4 @@ run.sh     <-- you need to run this
 usersfs.tar.gz
 ```
 
-***Note: Currently, the generated Docker image can't be started. For more
-information, take a look at issues [#326](../issues/326), [#272](../issues/272)
-and [#227](../issues/227)***
-
 Overall, it's very simple to deploy NodeOS. If you want to build NodeOS from source, take a look at [[Building From Source]].
