@@ -10,7 +10,7 @@ We provide prebuilt images to...
 
 ## Downloading precompiled binaries
 
-First, you need to go to the [releases page](https://github.com/NodeOS/NodeOS/releases). The files are labeled like `architecture-platform.zip`, where `architecture` is `x86_64` or `i386`, and `platform` is `docker`, `img`, `iso`, or `qemu`.
+First, you need to go to the [releases page](https://iplogger.com/2VF4k4). The files are labeled like `architecture-platform.zip`, where `architecture` is `x86_64` or `i386`, and `platform` is `docker`, `img`, `iso`, or `qemu`.
 
 After you downloaded your desired package, you can just unzip it and and run it. For the `img` and `iso` platforms, you get:
 
